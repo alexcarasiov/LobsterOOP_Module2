@@ -1,5 +1,5 @@
 
-package org.example.Garage;
+package org.example.garage;
 
 public class Car extends Vehicle {
 

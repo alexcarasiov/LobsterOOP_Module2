@@ -1,15 +1,15 @@
-package org.example;
+package org.example.humans;
 
-import org.example.Animals.Dog;
-import org.example.Gadgets.ElectronicDevice;
-import org.example.Garage.Car;
+import org.example.Employable;
+import org.example.animals.Dog;
+import org.example.gadgets.ElectronicDevice;
+import org.example.garage.Car;
 
 import java.util.ArrayList;
-import java.util.GregorianCalendar;
 import java.util.List;
 import java.util.Objects;
 
-public class Person extends Human {
+public class Person extends Human implements Employable {
 
     private String profession;
     private String nationality;
@@ -128,5 +128,10 @@ public class Person extends Human {
                 city,
                 employed
         );
+    }
+
+    @Override
+    public void work() {
+        System.out.println("Person " + getFirstName() + " " + getLastName() + " is working.");
     }
 }

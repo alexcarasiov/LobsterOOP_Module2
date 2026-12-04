@@ -1,4 +1,4 @@
-package org.example;
+package org.example.humans;
 
 import java.util.Objects;
 
@@ -63,4 +63,6 @@ public class Human {
                 ", gender='" + gender + '\'' +
                 '}';
     }
+
+
 }

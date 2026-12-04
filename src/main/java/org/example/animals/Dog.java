@@ -1,4 +1,4 @@
-package org.example.Animals;
+package org.example.animals;
 
 
 import java.util.Objects;
@@ -73,5 +73,6 @@ public class Dog extends Animal {
     public int hashCode() {
         return Objects.hash(super.hashCode(), breed, isTrained, isVaccinated, favoriteToy);
     }
+
 }
 

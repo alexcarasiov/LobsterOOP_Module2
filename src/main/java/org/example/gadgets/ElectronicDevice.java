@@ -1,4 +1,7 @@
-package org.example.Gadgets;
+package org.example.gadgets;
+
+import org.example.Playable;
+import org.example.counter.Calculator;
 
 public class ElectronicDevice {
     private String brand;

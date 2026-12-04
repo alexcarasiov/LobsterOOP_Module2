@@ -1,4 +1,4 @@
-package org.example.Gadgets;
+package org.example.gadgets;
 
 import java.util.Objects;
 

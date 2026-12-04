@@ -1,5 +1,7 @@
-package org.example.Animals;
+package org.example.animals;
 
+
+import java.sql.SQLOutput;
 import java.util.Objects;
 
 public class Animal {
@@ -69,4 +71,5 @@ public class Animal {
     public int hashCode() {
         return Objects.hash(name, species, age, weight, gender);
     }
+
 }
