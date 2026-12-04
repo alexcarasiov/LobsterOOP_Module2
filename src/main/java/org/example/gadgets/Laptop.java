@@ -1,9 +1,11 @@
-package org.example.Gadgets;
+package org.example.gadgets;
 
+
+import org.example.Playable;
 
 import java.util.Objects;
 
-public class Laptop extends ElectronicDevice {
+public class Laptop extends ElectronicDevice implements Playable {
 
     private String processor;
     private int ramGB;
@@ -98,6 +100,11 @@ public class Laptop extends ElectronicDevice {
     @Override
     public int hashCode() {
         return Objects.hash(processor, ramGB, storageGB, screenSize, hasDedicatedGPU);
+    }
+
+    @Override
+    public void play() {
+        System.out.println(getBrand() + " " +getModel() + " is playing.");
     }
 }
 
